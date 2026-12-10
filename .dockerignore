@@ -1,0 +1,70 @@
+# Control de versiones
+.git
+.gitignore
+.gitattributes
+
+# Secretos y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentación
+*.md
+docs/
+reportes/
+entregables/
+
+# Pruebas
+tests/
+coverage/
+*.test.php
+phpunit.xml
+
+# Archivos temporales
+*.bak
+*.backup
+*.old
+*.tmp
+tmp/
+temp/
+
+# Archivos de Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Bases de datos locales
+*.sql
+*.sql.gz
+!docker/db/*.sql
+
+# CI/CD
+.github/
+
+# Almacenamiento temporal
+storage/logs/
+storage/cache/
+storage/sessions/
+app/cache/
+app/logs/
+
+# Config con secretos
+app/config/bee_config.secrets.php

@@ -1,0 +1,35 @@
+composer.phar
+/vendor/
+vendor
+app/composer.lock
+
+# Commit your application's lock file https://getcomposer.org/doc/01-basic-usage.md#commit-your-composer-lock-file-to-version-control
+# You may choose to ignore a library lock file http://getcomposer.org/doc/02-libraries.md#lock-file
+# composer.lock
+prepros.config
+app/config/config.php
+
+# Credenciales reales de producción (Pasada 17) — bee_config.php ya no las
+# contiene directamente, viven aquí; ver bee_config.secrets.example.php
+app/config/bee_config.secrets.php
+
+app/controllers/pruebasController.php
+templates/views/pruebas/
+.envnode_modules/
+node_modules/
+
+# Docker (opcional, solo si NO quieres versionar estos archivos)
+# Nota: el Dockerfile, compose.yaml, .dockerignore y .env.example
+# SÍ deben versionarse, por eso no se incluyen aquí.
+
+# Archivos de respaldo y temporales adicionales
+*.bak
+*.backup
+*.old
+*.tmp
+
+# Carpetas de caché de la aplicación
+app/cache/
+app/logs/
+storage/cache/
+storage/sessions/

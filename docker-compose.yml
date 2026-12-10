@@ -1,0 +1,29 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: nom035_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: db_beeframework
+    ports:
+      - "3307:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./docker/db_beeframework.sql:/docker-entrypoint-initdb.d/init.sql
+
+  web:
+    build: .
+    container_name: nom035_web
+    restart: always
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    volumes:
+      - .:/var/www/html
+    environment:
+      - APP_ENV=production
+
+volumes:
+  db_data:
